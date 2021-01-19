@@ -11,9 +11,11 @@ Tetrode twisting is explained in more detail in this [JOVE paper](https://www.jo
 [GitHub: Open Ephys tetrode twister](https://github.com/open-ephys/twister),  [Open Ephys webpage](https://open-ephys.org/twister)
 
 We placed the twister on a movable table for easy height adjustments towards a custom-made fixation cross on the top to seperate the four wires.
-A hook is fixed to the twister.
+A hook is fixed to the twister, that collects the wires. At the top of the cross will be the side of the tetrodes used to attach them to the EIB.
 
-**pictures of cross and hock here**
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/tetrode_twister.png" width="200">
+
+
 
 * prepare a clean and dust free environment
 * cut 40 cm tungsten wire
@@ -23,6 +25,7 @@ _settings differ depending on the length and the used material of the wires. Ini
 * afterwards release tension by slowly lifting the table and cut tetrode at the side of the fixation cross
 * handle tetrodes extremely careful, and only touch them with forceps at the ends which are cut away later, insulation can break very easily
 * fixate each wire from the backside with a golden pin into the appropriate holes for one tetrode (indicated in figure for our EIB: 1-4, ..., 17-20,...)
+
 _also check for cross-links, wire ends shouldn't touch each other_
 
 <img src="https://github.com/MarcelMB/TetrODrive/blob/main/EIB_PCB/EIB_circuit_back.png" width="200">
@@ -41,29 +44,39 @@ _you can use any other EIB, that do not need manual fixation of the connector, w
 We included a short [reflow tutorial](https://github.com/MarcelMB/TetrODrive/wiki/Reflow-process-of-the-EIB) in case you want to use this process
 
 * with all the tetrodes (up to 8) fixed on the EIB apply the silicone protective coating from the front and backside of the EIB to the golden pins 
+* solder reference and ground electrodes before or during the surgery, the reference electrode should be placed as close as possible without picking up the same signal as the tetrodes
 
-The intan headstage has an omnetics adapter. Therefore and we use an adapter to connect the Hirose DF 12 to the Intan headstage
+The intan headstage has an omnetics connector. Therefore, we use a permanently intan headstage attached adapter that has a female Hirose DF 12 connector and an Omnetics connector.
 
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/intan_headstage.png" width="200">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/intan_headstage.png" width="400">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/EIB_adapter.png" width="200">
 
-Adapter to convert Hirose DF 12 to omnetics  Intan connection: make Foto
+
 
 
 # Optical fibers
 
-* general explanation of how to handle, polish, and fixate fiber into the ferrule can be found here
+* general explanation of how to handle, polish, and cleave fibers can be found in the [Thorlabs documentation](https://www.thorlabs.de/drawings/348b7aa0f1ab9ff1-123BBB47-F51F-9002-1ECC37BEE99F44C3/FN96A-Manual.pdf)
 * to reduce autofluorescence we used a steel ferrule for fiber photometry, for regular optogenetic stimulation we used a ceramic ferrule
-* Since the fiber will be going in a loop from the EIB to the microdrive it is important to protect it
-* we insert it in a Kevlar protective tubing
-* cut protective tubing. push Kevlar slighlty out (5-10 mm) cutaway 10 mm fro the other side, fixate kevlar fibers and push fiber inside the tube, move Kevlar so that both ends have Kevlar fibers outside, glue the Fibers of the one end already to the ferrule
+* since the fiber will be going in a loop from the EIB to the microdrive it is important to protect it
+* we insert it in a kevlar protective tubing
+* cut protective tubing. push kevlar slightly out (5-10 mm), cutaway 10 mm from the other side, fixate kevlar fibers and push fiber inside the tube, move Kevlar fibers so that both ends have kevlar fibers outside, 
+
+glue the kevlar fibers of the one end to the ferrule, the other end kevlar fibers will be glued later to the guide cannula of the microdrive
+
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/kevlar_fiber.png" width="400">
 
 
 # 3D printing
 
-the procedure is described in the [ReadMe](https://github.com/MarcelMB/TetrODrive) 
+* the procedure is described in the [ReadMe](https://github.com/MarcelMB/TetrODrive) 
+* here are the [design files](https://github.com/MarcelMB/TetrODrive/tree/main/CAD) and [3D print files](https://github.com/MarcelMB/TetrODrive/tree/main/3D%20print%20stl)
 
 
 # TetrODrive assembly
+
+in this wiki, we additionally provide photographs of the illustrations in the paper
+
 **you should have the following parts prepared**
 
 * 3D printed body and head 
@@ -71,11 +84,15 @@ the procedure is described in the [ReadMe](https://github.com/MarcelMB/TetrODriv
 * EIB with fixated tetrodes and protective silicone 
 
 _the assembly is very quick_
-**add photos here**
-* enlargening fo the holes in the body and head: with a manually operated handheld drill holder (not mechanically)
+
+* enlargening of the holes in the body and head: with a manually operated handheld drill holder (not mechanically)
+
 * **body**: 
 
 middle screw hole --> 0.8 mm drill, followed by M1x0.25 thread tapping
+
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/pre_drill_screw_hole.png" width="200">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/m1Thread.png" width="400">
 
 **thread tapping carefully: 3D print must be dry and UV cured, don't apply strong pressure, repeatedly (4-5 times) remove and clear resin dust from the tap**
 
@@ -105,7 +122,7 @@ _with a cutter tip attached instead_
 
 
 
-
+* measure the optical output through the microdrive implanted optical fiber to later estimate the in vivo used light intensity
 
 
 
