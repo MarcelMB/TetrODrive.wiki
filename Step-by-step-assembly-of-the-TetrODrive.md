@@ -15,7 +15,8 @@ A hook is fixed to the twister.
 
 **pictures of cross and hock here**
 
-* 40 cm tungsten wire
+* prepare a clean and dust free environment
+* cut 40 cm tungsten wire
 * twister settings: 80 forward, 20 backward
 _settings differ depending on the length and the used material of the wires. Initially play around with the settings._
 * after twisting but still clamped inside use a heat gun (220 degree celsius, might vary depending on insulation) from three different sides slowly (5 s) up and down, airflow output low, a few cm distance
@@ -70,10 +71,40 @@ the procedure is described in the [ReadMe](https://github.com/MarcelMB/TetrODriv
 * EIB with fixated tetrodes and protective silicone 
 
 _the assembly is very quick_
+**add photos here**
 * enlargening fo the holes in the body and head: with a manually operated handheld drill holder (not mechanically)
-* body: middle screw hole --> 0.8 mm drill, followed by M1x0.25 thread tapping
+* **body**: 
+
+middle screw hole --> 0.8 mm drill, followed by M1x0.25 thread tapping
 
 **thread tapping carefully: 3D print must be dry and UV cured, don't apply strong pressure, repeatedly (4-5 times) remove and clear resin dust from the tap**
+
+two outer holes for metal cannulas are enlarged with a 1 mm drill
+use a piece of the metal cannula to ensure its smooth movement
+
+* **head**
+
+same as in body: two outer holes for metal cannulas are enlarged with a 1 mm drill
+
+a 10 mm long M1 screw is screwed into the middle hole (without any previous modification to the middle head hole)
+
+fixate nut from the bottom and screw the nut to the screw (careful: apply UV glue only on nut/screw fixation)
+
+cut two stainless steel tubing pieces (1 mm diameter, hollow inside): approximate 10 and 15 cm
+
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/Proxonn_grinder_cutter.png" width="500">
+
+_with a cutter tip attached instead_
+
+
+
+
+
+
+
+
+
+
 
 
 
