@@ -10,8 +10,8 @@ Tetrode twisting is explained in more detail in this [JOVE paper](https://www.jo
 
 [GitHub: Open Ephys tetrode twister](https://github.com/open-ephys/twister),  [Open Ephys webpage](https://open-ephys.org/twister)
 
-We placed the twister on a movable table for easy height adjustments towards a custom-made fixation cross on the top to seperate the four wires.
-A hook is fixed to the twister, that collects the wires. At the top of the cross will be the side of the tetrodes used to attach them to the EIB.
+We placed the twister on a folding lifting table pad for easy height adjustments pointing towards a custom-made fixation cross on the top to separate the four wires.
+A hook, that collects the wires, is fixed to the twister clamp. The tetrode ends at the hook will be used for attachment to the EIB.
 
 <img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/tetrode_twister.png" width="200">
 
@@ -58,7 +58,7 @@ The intan headstage has an omnetics connector. Therefore, we use a permanently i
 
 * general explanation of how to handle, polish, and cleave fibers can be found in the [Thorlabs documentation](https://www.thorlabs.de/drawings/348b7aa0f1ab9ff1-123BBB47-F51F-9002-1ECC37BEE99F44C3/FN96A-Manual.pdf)
 * to reduce autofluorescence we used a steel ferrule for fiber photometry, for regular optogenetic stimulation we used a ceramic ferrule
-* since the fiber will be going in a loop from the EIB to the microdrive it is important to protect it
+* since the fiber will be going in a loop from the EIB to the microdrive it is important that the fiber is long enough and to protect it
 * we insert it in a kevlar protective tubing
 * cut protective tubing. push kevlar slightly out (5-10 mm), cutaway 10 mm from the other side, fixate kevlar fibers and push fiber inside the tube, move Kevlar fibers so that both ends have kevlar fibers outside, 
 
@@ -146,13 +146,25 @@ _this is a useful tool for cutting: attach a cutter tip instead of the here disp
 * optical fiber in protective Kevlar tubing attached to the ferrule
 * EIB with fixated tetrodes and protective silicone 
 
+* the optical fiber should be inserted and marked at the appropriate protrusion length that is needed from the bottom of the TetrODrive
+* take the fiber out again and cut it to the appropriate length
+* tetrodes are inserted with forceps (touching at the tips that are later cutaway)
+* optical fiber is inserted between the tetrodes
+* glue the kevlar, the optical fiber itself, and the tetrodes to the guide cannula at the microdrive head
 
-* first the tetrodes are inserted and then the optical fiber
-_the optical fiber should be cut to the appropriate protrusion length that is needed from the bottom of the TetrODrive_
+* distribute the tetrodes equally around the fiber with a sharpened toothpick or with forceps touching the protruding area that is later cut away
+* now very carefully with the tiniest drop of UV glue using an insect pin or sharpened toothpick apply UV glue at the base of the fiber and tetrode (where fiber and tetrode leave the microdrive)
+* use a very small amount of UV glue to prevent diameter increase and don't apply UV glue at the tip of the fiber
+* using carbide-tipped scissors the tetrodes are cut to a length of approximately 500 micrometers (or a bit less: 300 micormeters) longer than the fiber tip
 
-_the tetrodes are cut later_
+* now the ferrule of the optical fiber is glued to the EIB backside (it helps to roughen the EIB with a sharp blade for better adhesion of the UV glue)
 
 
+# Gold Plating and optical mesurement
+
+* dip the electrode tips into a gold plating solution and use the NanoZ (Multi Channel Systems) to lower the impedance to around 150 kOhm
+* settings [NanoZ](https://www.multichannelsystems.com/products/nanoz): plating current: -0.015 microA, 1 s, 30 runs
+* check for cross-links that could occur due to over plating
 
 
 
@@ -160,6 +172,3 @@ _the tetrodes are cut later_
 
 
 
-* dip the electrode tips into a gold plating solution and use the NanoZ (Multi Channel Systems) to lower the impedance to around 150 kOhm
-* settings [NanoZ](https://www.multichannelsystems.com/products/nanoz): plating current: -0.015 microA, 1 s, 30 runs
-* check for cross-links that could occur due to over plating
