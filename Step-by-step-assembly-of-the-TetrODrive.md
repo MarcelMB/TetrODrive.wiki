@@ -58,8 +58,9 @@ The intan headstage has an omnetics connector. Therefore, we use a permanently i
 
 * general explanation of how to handle, polish, and cleave fibers can be found in the [Thorlabs documentation](https://www.thorlabs.de/drawings/348b7aa0f1ab9ff1-123BBB47-F51F-9002-1ECC37BEE99F44C3/FN96A-Manual.pdf)
 * to reduce autofluorescence we used a steel ferrule for fiber photometry, for regular optogenetic stimulation we used a ceramic ferrule
-* since the fiber will be going in a loop from the EIB to the microdrive it is important that the fiber is long enough and to protect it
-* we insert it in a kevlar protective tubing
+* since the fiber will be going in a loop from the EIB to the microdrive it is important that the fiber is long enough
+* for protection we insert it in a kevlar protective tubing
+* the length without kevlar protection should be also long enough: since it has to enter the cannula of the microdrive and protrude to the appropriate in vivo length
 * cut protective tubing. push kevlar slightly out (5-10 mm), cutaway 10 mm from the other side, fixate kevlar fibers and push fiber inside the tube, move Kevlar fibers so that both ends have kevlar fibers outside, 
 
 glue the kevlar fibers of the one end to the ferrule, the other end kevlar fibers will be glued later to the guide cannula of the microdrive
@@ -158,6 +159,8 @@ _this is a useful tool for cutting: attach a cutter tip instead of the here disp
 * using carbide-tipped scissors the tetrodes are cut to a length of approximately 500 micrometers (or a bit less: 300 micormeters) longer than the fiber tip
 
 * now the ferrule of the optical fiber is glued to the EIB backside (it helps to roughen the EIB with a sharp blade for better adhesion of the UV glue)
+
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/EIB_TetrODrive_fiber.png" width="300">
 
 
 # Gold Plating and optical mesurement
