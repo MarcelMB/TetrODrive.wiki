@@ -41,10 +41,6 @@ We included a short [reflow tutorial](https://github.com/MarcelMB/TetrODrive/wik
 
 * with all the tetrodes (up to 8) fixed on the EIB apply the silicone protective coating from the front and backside of the EIB to the golden pins 
 
-* 
-
-
-
 The intan headstage has an omnetics adapter. Therefore and we use an adapter to connect the Hirose DF 12 to the Intan headstage
 
 <img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/intan_headstage.png" width="200">
@@ -52,5 +48,36 @@ The intan headstage has an omnetics adapter. Therefore and we use an adapter to 
 Adapter to convert Hirose DF 12 to omnetics  Intan connection: make Foto
 
 
+# Optical fibers
+
+* general explanation of how to handle, polish, and fixate fiber into the ferrule can be found here
+* to reduce autofluorescence we used a steel ferrule for fiber photometry, for regular optogenetic stimulation we used a ceramic ferrule
+* Since the fiber will be going in a loop from the EIB to the microdrive it is important to protect it
+* we insert it in a Kevlar protective tubing
+* cut protective tubing. push Kevlar slighlty out (5-10 mm) cutaway 10 mm fro the other side, fixate kevlar fibers and push fiber inside the tube, move Kevlar so that both ends have Kevlar fibers outside, glue the Fibers of the one end already to the ferrule
 
 
+# 3D printing
+
+the procedure is described in the [ReadMe](https://github.com/MarcelMB/TetrODrive) 
+
+
+# TetrODrive assembly
+**you should have the following parts prepared**
+
+* 3D printed body and head 
+* optical fiber in protective Kevlar tubing attached to the ferrule
+* EIB with fixated tetrodes and protective silicone 
+
+_the assembly is very quick_
+* enlargening fo the holes in the body and head: with a manually operated handheld drill holder (not mechanically)
+* body: middle screw hole --> 0.8 mm drill, followed by M1x0.25 thread tapping
+
+**thread tapping carefully: 3D print must be dry and UV cured, don't apply strong pressure, repeatedly (4-5 times) remove and clear resin dust from the tap**
+
+
+
+
+* dip the electrode tips into a gold plating solution and use the NanoZ (Multi Channel Systems) to lower the impedance to around 150 kOhm
+* settings [NanoZ](https://www.multichannelsystems.com/products/nanoz): plating current: -0.015 microA, 1 s, 30 runs
+* check for cross-links that could occur due to over plating
