@@ -1,4 +1,4 @@
-Parts and material [list](https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/parts%20sheet.md) you can find here:
+**Parts and materials can be found [here](https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/parts%20sheet.md)** 
 
 # Tetrodes
 
@@ -77,11 +77,12 @@ glue the kevlar fibers of the one end to the ferrule, the other end kevlar fiber
 
 in this wiki, we additionally provide photographs of the illustrations in the paper
 
-**you should have the following parts prepared**
+every UV glue step is accompanied by immediate UV lamp hardening
+
+**you should have the following previous parts prepared**
 
 * 3D printed body and head 
-* optical fiber in protective Kevlar tubing attached to the ferrule
-* EIB with fixated tetrodes and protective silicone 
+
 
 _the assembly is very quick_
 
@@ -92,31 +93,64 @@ _the assembly is very quick_
 middle screw hole --> 0.8 mm drill, followed by M1x0.25 thread tapping
 
 <img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/pre_drill_screw_hole.png" width="200">
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/m1Thread.png" width="400">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/m1Thread.png" width="200">
 
-**thread tapping carefully: 3D print must be dry and UV cured, don't apply strong pressure, repeatedly (4-5 times) remove and clear resin dust from the tap**
+**thread tapping carefully: 3D print must be dry and UV light cured, don't apply strong pressure, repeatedly (4-5 times) remove and clear resin dust from the tap**
 
-two outer holes for metal cannulas are enlarged with a 1 mm drill
+ two outer holes --> 1 mm drill, for insertion of metal cannulas 
+
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/body_1mm_drill.png" width="200">
+
 use a piece of the metal cannula to ensure its smooth movement
 
 * **head**
 
-same as in body: two outer holes for metal cannulas are enlarged with a 1 mm drill
+same as in body: two outer holes --> 1 mm drill, for insertion of metal cannulas for metal cannulas 
 
-a 10 mm long M1 screw is screwed into the middle hole (without any previous modification to the middle head hole)
+ use a piece of the metal cannula to ensure its smooth movement
 
-fixate nut from the bottom and screw the nut to the screw (careful: apply UV glue only on nut/screw fixation)
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/head_1mm_drill.png" width="200">
 
-cut two stainless steel tubing pieces (1 mm diameter, hollow inside): approximate 10 and 15 cm
+ a 10 mm long M1 screw is screwed into the middle hole (without any previous modification to the middle head hole)
+
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/screw_fixation_head.png" width="200">
+
+fixate nut from the bottom and glue the nut to the screw (careful: apply UV glue only on nut/screw fixation, the screw has to turn freely)
+
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/head_screw_nut.png" width="200">
+
+* cut (using electric drill/grinder/cutter e.g. Proxonn) two stainless steel tubing pieces (1 mm diameter, hollow inside): approximate 10 and 15 cm
+* deburr the cannula ends to prevent damage to the tetrode isolation layer (using electric drill/grinder/cutter e.g. Proxonn + sandpaper)
+* check for obstructions in the cannula (using a small drill < 1mm diameter)
 
 <img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/Proxonn_grinder_cutter.png" width="500">
 
-_with a cutter tip attached instead_
+_this is a useful tool for cutting: attach a cutter tip instead of the here displayed one_
 
 
+* insert cannulas into microdrive head and screw a few turns to merge the head with the body 
+
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/head_body_merge.png" width="100">
+
+* fixate the cannulas to the head and body: apply a small amount of UV glue on the marked positions (black circles) of the cannulas
+
+* seal the two lower holes (screw and support cannula) with e.g. tape
+
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/microdrive_UVpoints.png" width="100">
+
+# Tetrode and fiber loading
+
+**you should have the following previous parts prepared**
+
+* assembled TetrODrive (body + heat merging)
+* optical fiber in protective Kevlar tubing attached to the ferrule
+* EIB with fixated tetrodes and protective silicone 
 
 
+* first the tetrodes are inserted and then the optical fiber
+_the optical fiber should be cut to the appropriate protrusion length that is needed from the bottom of the TetrODrive_
 
+_the tetrodes are cut later_
 
 
 
