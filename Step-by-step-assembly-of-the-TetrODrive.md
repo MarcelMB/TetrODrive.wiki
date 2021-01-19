@@ -44,6 +44,9 @@ _you can use any other EIB, that do not need manual fixation of the connector, w
 We included a short [reflow tutorial](https://github.com/MarcelMB/TetrODrive/wiki/Reflow-process-of-the-EIB) in case you want to use this process
 
 * with all the tetrodes (up to 8) fixed on the EIB apply the silicone protective coating from the front and backside of the EIB to the golden pins 
+
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/EIB_silicone.png" width="150">
+
 * solder reference and ground electrodes before or during the surgery, the reference electrode should be placed as close as possible without picking up the same signal as the tetrodes
 
 The intan headstage has an omnetics connector. Therefore, we use a permanently intan headstage attached adapter that has a female Hirose DF 12 connector and an Omnetics connector.
@@ -96,7 +99,7 @@ middle screw hole --> 0.8 mm drill, followed by M1x0.25 thread tapping
 <img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/pre_drill_screw_hole.png" width="200">
 <img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/m1Thread.png" width="200">
 
-**thread tapping carefully: 3D print must be dry and UV light cured, don't apply strong pressure, repeatedly (4-5 times) remove and clear resin dust from the tap**
+**thread tapping carefully: 3D print must be dry and UV light-cured, don't apply strong pressure, repeatedly (4-5 times) remove and clear resin dust from the tap**
 
  two outer holes --> 1 mm drill, for insertion of metal cannulas 
 
@@ -141,29 +144,42 @@ _this is a useful tool for cutting: attach a cutter tip instead of the here disp
 
 # Tetrode and fiber loading
 
-**you should have the following previous parts prepared**
+**you should have the following parts prepared**
 
-* assembled TetrODrive (body + heat merging)
+* assembled TetrODrive (body + head merging)
 * optical fiber in protective Kevlar tubing attached to the ferrule
 * EIB with fixated tetrodes and protective silicone 
 
+***
+
 * the optical fiber should be inserted and marked at the appropriate protrusion length that is needed from the bottom of the TetrODrive
+
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/fiber_length.png" width="350">
+
 * take the fiber out again and cut it to the appropriate length
-* tetrodes are inserted with forceps (touching at the tips that are later cutaway)
+
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/cut_fiber.png" width="200">
+
+* tetrodes are inserted with forceps (apply force only at the tips that are later cutaway)
 * optical fiber is inserted between the tetrodes
 * glue the kevlar, the optical fiber itself, and the tetrodes to the guide cannula at the microdrive head
 
-* distribute the tetrodes equally around the fiber with a sharpened toothpick or with forceps touching the protruding area that is later cut away
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/tetrode_fiber_glue.jpg" width="150">
+
+* distribute the tetrodes equally around the fiber with a sharpened toothpick or with forceps touching the protruding area that is later cutaway
+
+** need a photo of this**
+
 * now very carefully with the tiniest drop of UV glue using an insect pin or sharpened toothpick apply UV glue at the base of the fiber and tetrode (where fiber and tetrode leave the microdrive)
 * use a very small amount of UV glue to prevent diameter increase and don't apply UV glue at the tip of the fiber
-* using carbide-tipped scissors the tetrodes are cut to a length of approximately 500 micrometers (or a bit less: 300 micormeters) longer than the fiber tip
+* using carbide-tipped scissors the tetrodes are cut to a length of approximately 500 micrometers (or a bit less: 300 micrometers) longer than the fiber tip
 
-* now the ferrule of the optical fiber is glued to the EIB backside (it helps to roughen the EIB with a sharp blade for better adhesion of the UV glue)
+* now the ferrule of the optical fiber is glued to the EIB backside (for better adhesion: it helps to roughen the area to be glued on the EIB with a sharp blade)
 
 <img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/EIB_TetrODrive_fiber.png" width="300">
 
 
-# Gold Plating and optical mesurement
+# Gold Plating and optical measurement
 
 * dip the electrode tips into a gold plating solution and use the NanoZ (Multi Channel Systems) to lower the impedance to around 150 kOhm
 * settings [NanoZ](https://www.multichannelsystems.com/products/nanoz): plating current: -0.015 microA, 1 s, 30 runs
@@ -174,4 +190,18 @@ _this is a useful tool for cutting: attach a cutter tip instead of the here disp
 * measure the optical output through the microdrive implanted optical fiber to later estimate the in vivo used light intensity
 
 
+# The implanted TetrODrive is decoupled from the EIB and protected with Parafilm
 
+the custom-head plate allows head-fixation and space for TetrODrive insertion
+**link file head plate**
+**head plate designs foto**
+
+* Parafilm allows
+
+ an easy adaption of the implants spatial orientations
+
+it is fast applied and taken off without any additional weight and increased size of a cap
+
+a thin-layer is robust enough for wire and fiber protection
+
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/head_fixed_in_vivo_implant.png" width="600">
