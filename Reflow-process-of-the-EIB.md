@@ -40,6 +40,8 @@ _the reflow control unit is simply connected to the power plug of the small oven
 
 _we use Reflow Controller V3 PRO from Beta LAYOUT_
 
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/Reflow/reflow_control_unit.png" width="200">
+
 <img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/Reflow/EIB_oven.jpg" width="300">
 
 
