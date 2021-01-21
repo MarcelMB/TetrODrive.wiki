@@ -21,10 +21,11 @@ A hook, that collects the wires, is fixed to the twister clamp. The tetrode ends
 * cut 40 cm tungsten wire
 * twister settings: 80 forward, 20 backward
 _settings differ depending on the length and the used material of the wires. Initially play around with the settings._
-* after twisting but still clamped inside use a heat gun (220 degree celsius, might vary depending on insulation) from three different sides slowly (5 s) up and down, airflow output low, a few cm distance
+* after twisting but still clamped inside using a heat gun (220-degree Celsius, might vary depending on insulation) from three different sides slowly (5 s) up and down, airflow output low, a few cm distances
 * afterwards release tension by slowly lifting the table and cut tetrode at the side of the fixation cross
 * handle tetrodes extremely careful, and only touch them with forceps at the ends which are cut away later, insulation can break very easily
 * fixate each wire from the backside with a golden pin into the appropriate holes for one tetrode (indicated in figure for our EIB: 1-4, ..., 17-20,...)
+* the golden pins fit perfectly and do not need additional steps for fixation (silicone layer is later added for protection)
 
 _also check for cross-links, wire ends shouldn't touch each other_
 
@@ -168,13 +169,16 @@ _this is a useful tool for cutting: attach a cutter tip instead of the here disp
 
 * distribute the tetrodes equally around the fiber with a sharpened toothpick or with forceps touching the protruding area that is later cutaway
 
-** need a photo of this**
-
 * now very carefully with the tiniest drop of UV glue using an insect pin or sharpened toothpick apply UV glue at the base of the fiber and tetrode (where fiber and tetrode leave the microdrive)
+
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/tetrode_fiber_glue.png" width="300">
+
 * use a very small amount of UV glue to prevent diameter increase and don't apply UV glue at the tip of the fiber
-* using carbide-tipped scissors the tetrodes are cut to a length of approximately 500 micrometers (or a bit less: 300 micrometers) longer than the fiber tip
+* using carbide-tipped scissors the tetrodes are cut to a length of approximately 500 micrometers (or a bit less: 300 micrometers) longer than the fiber tip, cut with a slight angle to lower the chances of cross-links 
 
 * now the ferrule of the optical fiber is glued to the EIB backside (for better adhesion: it helps to roughen the area to be glued on the EIB with a sharp blade)
+
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/ferrule_glue.png" width="200">
 
 <img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/EIB_TetrODrive_fiber.png" width="300">
 
