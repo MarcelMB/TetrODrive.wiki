@@ -36,7 +36,7 @@ _we use lead-free M8 no clean solder paste from AIM solder_
 
 * put EIB board into a small oven that is connected to a Reflow Control Unit
 
-_the reflow control unit is simply connected to the power plug of the small oven and has a temperature sensor which is placed in the oven_
+_simply connect the oven to the power outlet via the reflow control unit and place the temperature sensor in the oven_
 
 _we use Reflow Controller V3 PRO from Beta LAYOUT_
 
