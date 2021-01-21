@@ -2,6 +2,11 @@
 
 **reflow allows you to solder efficiently several Hirose Df 12 connectors to the EIB**
 
+3 easy steps are necessary:
+1. solder paste application
+2. connector placement
+3. solder reflow
+
 * fixate the EIB board with magnets on a magnetic board, it must not move during the procedure
 <img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/Reflow/EIB_fixation.jpg" width="400">
 
@@ -14,6 +19,9 @@
 <img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/Reflow/aligned_gold_mask.png" width="400">
 
 * apply solder paste in the direction of the holes with a silicone spatula
+
+_we use lead-free M8 no clean solder paste from AIM solder_
+
 <img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/Reflow/solder_paste_application.jpg" width="200">
 
 * get rid of excess paste 
@@ -32,16 +40,20 @@ _the reflow control unit is simply connected to the power plug of the small oven
 
 _we use Reflow Controller V3 PRO from Beta LAYOUT_
 
-we use a controller, which controls the heating and cooling steps automatically: name and steps XXXX
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/Reflow/EIB_oven.jpg" width="300">
 
 
+the heating and cooling steps are controlled automatically (just turn on the oven on maximum heat):
+1. Pre-heat to 130 °C
+2. Soak: heat up to 180 °C in 90 s (shortly before solder temperature)
+3. Reflow: heat up to 235 °C for 140 s
 
-* check for cross-links (by checking the resistance) between the golden pins on the Hirose DF 12
-_only use EIB without any cross-links that might occur when reflow is performed wrong_
 
+* after cooling down, check for cross-links (by checking the resistance) between the golden pins on the Hirose DF 12
+_only use EIB without any cross-links ( which might occur when reflow is performed wrong)_
 
+* this illustration summarizes the reflow process:
 <img src="https://github.com/MarcelMB/TetrODrive/blob/main/EIB_PCB/reflow_illustration.png" width="500">
 
 Figure from [Development of an integrated reflow soldering control system using incremental hybrid process knowledge](https://doi.org/10.1016/j.eswa.2004.12.025)
 
-Adapter to convert Hirose DF 12 to omnetics  Intan connection: make Foto
