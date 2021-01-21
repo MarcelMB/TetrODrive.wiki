@@ -24,7 +24,7 @@ _settings differ depending on the length and the used material of the wires. Ini
 * after twisting but still clamped inside using a heat gun (220-degree Celsius, might vary depending on insulation) from three different sides slowly (5 s) up and down, airflow output low, a few cm distances
 * afterwards release tension by slowly lifting the table and cut tetrode at the side of the fixation cross
 * handle tetrodes extremely careful, and only touch them with forceps at the ends which are cut away later, insulation can break very easily
-* fixate each wire from the backside with a golden pin into the appropriate holes for one tetrode (indicated in figure for our EIB: 1-4, ..., 17-20,...)
+* fixate each wire from the backside with a golden pin into the appropriate hole holding a forceps  (each wire in a separate one, indicated in figure for our EIB: 1-4, ..., 17-20,...)
 * the golden pins fit perfectly and do not need additional steps for fixation (silicone layer is later added for protection)
 
 _also check for cross-links, wire ends shouldn't touch each other_
