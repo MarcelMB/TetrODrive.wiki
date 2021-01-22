@@ -1,4 +1,4 @@
-**Parts and materials can be found [here](https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/parts%20sheet.md)** 
+**Parts and materials can be found [here](https://github.com/MarcelMB/TetrODrive/wiki/Material-and-Tools)** 
 
 # Tetrodes
 
