@@ -51,6 +51,7 @@
 |UV glue|Loctite 4305|Loctite|-|
 |Cannula|Stainless-steel cannula tubing, outer diameter 1 mm|any regional distributor|-|ask institute workshop, for guide and support cannula, inside diameter is flexible: needs to fit only tetrodes and fiber
 |Implantation protection|KY jelly classic|KY|-|gel protection around the tetrode and optical fiber before applying dental cement
+|Protection|Parafilm All-purpose laboratory film|sigmaaldrich, amazone|-|should be available in any lab
 
 ## Optical fibers
 |    |||||
