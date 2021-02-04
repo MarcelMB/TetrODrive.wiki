@@ -197,15 +197,17 @@ _this is a useful tool for cutting: attach a cutter tip instead of the here disp
 # The implanted TetrODrive is decoupled from the EIB and protected with Parafilm
 
 the custom-head plate allows head-fixation and space for TetrODrive insertion
-**link file head plate**
-**head plate designs foto**
 
-* Parafilm allows
+we milled the head plate out of an aluminum alloy plate
 
- an easy adaption of the implants spatial orientations
+[stl file of the head plate](https://github.com/MarcelMB/TetrODrive/blob/main/head_plate_stl/head_plate_TetrODrive.stl)
 
-it is fast applied and taken off without any additional weight and increased size of a cap
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/head_plate_stl/head_plate2%20v6.jpg" width="200">
 
-a thin-layer is robust enough for wire and fiber protection
+* Parafilm as a protective layer allows an easy adaption of the implants spatial orientations
+
+* it is fast applied and taken off without any additional weight and increased size of a cap
+
+* a thin-layer is robust enough for wire and fiber protection
 
 <img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/head_fixed_in_vivo_implant.png" width="600">
