@@ -14,11 +14,11 @@ We placed the twister on a folding lifting table pad for easy height adjustments
 A hook, that collects the wires, is fixed to the twister clamp. The tetrode ends at the hook will be used for attachment to the EIB.
 
 
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/photos_wiki/tetrode_twister.png.png" width="200">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/photos_wiki/tetrode_twister.png" width="200">
 
 
 
-* prepare a clean and dust free environment
+* prepare a clean and dust-free environment
 * cut 40 cm tungsten wire
 * twister settings: 80 forward, 20 backward
 _settings differ depending on the length and the used material of the wires. Initially play around with the settings._
@@ -47,21 +47,21 @@ We included a short [reflow tutorial](https://github.com/MarcelMB/TetrODrive/wik
 
 * with all the tetrodes (up to 8) fixed on the EIB apply the silicone protective coating from the front and backside of the EIB to the golden pins 
 
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/EIB_silicone.png" width="150">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/photos_wiki/EIB_silicone.png" width="150">
 
 * solder reference and ground electrodes before or during the surgery, the reference electrode should be placed as close as possible without picking up the same signal as the tetrodes
 
 The intan headstage has an omnetics connector. Therefore, we use a permanently intan headstage attached adapter that has a female Hirose DF 12 connector and an Omnetics connector.
 
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/intan_headstage.png" width="400">
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/EIB_adapter.png" width="200">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/photos_wiki/intan_headstage.png" width="400">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/photos_wiki/EIB_adapter.png" width="200">
 
 
 
 
 # Optical fibers
 
-* general explanation of how to handle, polish, and cleave fibers can be found in the [Thorlabs documentation](https://www.thorlabs.de/drawings/348b7aa0f1ab9ff1-123BBB47-F51F-9002-1ECC37BEE99F44C3/FN96A-Manual.pdf)
+* general explanation of how to handle, polish and cleave fibers can be found in the [Thorlabs documentation](https://www.thorlabs.de/drawings/348b7aa0f1ab9ff1-123BBB47-F51F-9002-1ECC37BEE99F44C3/FN96A-Manual.pdf)
 * to reduce autofluorescence we used a steel ferrule for fiber photometry, for regular optogenetic stimulation we used a ceramic ferrule
 * since the fiber will be going in a loop from the EIB to the microdrive it is important that the fiber is long enough
 * for protection we insert it in a kevlar protective tubing
@@ -70,13 +70,13 @@ The intan headstage has an omnetics connector. Therefore, we use a permanently i
 
 glue the kevlar fibers of the one end to the ferrule, the other end kevlar fibers will be glued later to the guide cannula of the microdrive
 
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/kevlar_fiber.png" width="400">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/photos_wiki/kevlar_fiber.png" width="400">
 
 
 # 3D printing
 
 * the procedure is described in the [ReadMe](https://github.com/MarcelMB/TetrODrive) 
-* here are the [design files](https://github.com/MarcelMB/TetrODrive/tree/main/CAD) and [3D print files](https://github.com/MarcelMB/TetrODrive/tree/main/3D%20print%20stl)
+* here are the [design files](https://github.com/MarcelMB/TetrODrive/tree/main/TetrODrive_CAD) and [3D print files](https://github.com/MarcelMB/TetrODrive/tree/main/TetrODrive_stl)
 
 
 # TetrODrive assembly
@@ -98,14 +98,14 @@ _the assembly is very quick_
 
 middle screw hole --> 0.8 mm drill, followed by M1x0.25 thread tapping
 
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/pre_drill_screw_hole.png" width="200">
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/m1Thread.png" width="200">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/photos_wiki/pre_drill_screw_hole.png" width="200">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/photos_wiki/m1Thread.png" width="200">
 
 **thread tapping carefully: 3D print must be dry and UV light-cured, don't apply strong pressure, repeatedly (4-5 times) remove and clear resin dust from the tap**
 
  two outer holes --> 1 mm drill, for insertion of metal cannulas 
 
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/body_1mm_drill.png" width="200">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/photos_wiki/body_1mm_drill.png" width="200">
 
 use a piece of the metal cannula to ensure its smooth movement
 
@@ -115,34 +115,34 @@ same as in body: two outer holes --> 1 mm drill, for insertion of metal cannulas
 
  use a piece of the metal cannula to ensure its smooth movement
 
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/head_1mm_drill.png" width="200">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/photos_wiki/head_1mm_drill.png" width="200">
 
  a 10 mm long M1 screw is screwed into the middle hole (without any previous modification to the middle head hole)
 
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/screw_fixation_head.png" width="200">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/photos_wiki/screw_fixation_head.png" width="200">
 
 fixate nut from the bottom and glue the nut to the screw (careful: apply UV glue only on nut/screw fixation, the screw has to turn freely)
 
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/head_screw_nut.png" width="200">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/photos_wiki/head_screw_nut.png" width="200">
 
 * cut (using electric drill/grinder/cutter e.g. Proxonn) two stainless steel tubing pieces (1 mm diameter, hollow inside): approximate 10 and 15 cm
 * deburr the cannula ends to prevent damage to the tetrode isolation layer (using electric drill/grinder/cutter e.g. Proxonn + sandpaper)
 * check for obstructions in the cannula (using a small drill < 1mm diameter)
 
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/Proxonn_grinder_cutter.png" width="500">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/photos_wiki/Proxonn_grinder_cutter.png" width="500">
 
 _this is a useful tool for cutting: attach a cutter tip instead of the here displayed one_
 
 
 * insert cannulas into microdrive head and screw a few turns to merge the head with the body 
 
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/head_body_merge.png" width="100">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/photos_wiki/head_body_merge.png" width="100">
 
 * fixate the cannulas to the head and body: apply a small amount of UV glue on the marked positions (black circles) of the cannulas
 
 * seal the two lower holes (screw and support cannula) with e.g. tape
 
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/microdrive_UVpoints.png" width="100">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/photos_wiki/microdrive_UVpoints.png" width="100">
 
 # Tetrode and fiber loading
 
@@ -156,32 +156,32 @@ _this is a useful tool for cutting: attach a cutter tip instead of the here disp
 
 * the optical fiber should be inserted and marked at the appropriate protrusion length that is needed from the bottom of the TetrODrive
 
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/fiber_length.png" width="350">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/photos_wiki/fiber_length.png" width="350">
 
 * take the fiber out again and cut it to the appropriate length
 
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/cut_fiber.png" width="200">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/photos_wiki/cut_fiber.png" width="200">
 
 * tetrodes are inserted with forceps (apply force only at the tips that are later cutaway)
 * optical fiber is inserted between the tetrodes
 * glue the kevlar, the optical fiber itself, and the tetrodes to the guide cannula at the microdrive head
 
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/tetrode_fiber_glue.jpg" width="150">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/photos_wiki/tetrode_fiber_glue.jpg" width="150">
 
 * distribute the tetrodes equally around the fiber with a sharpened toothpick or with forceps touching the protruding area that is later cutaway
 
 * now very carefully with the tiniest drop of UV glue using an insect pin or sharpened toothpick apply UV glue at the base of the fiber and tetrode (where fiber and tetrode leave the microdrive)
 
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/tetrode_fiber_glue.png" width="300">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/photos_wiki/tetrode_fiber_glue.png" width="300">
 
 * use a very small amount of UV glue to prevent diameter increase and don't apply UV glue at the tip of the fiber
 * using carbide-tipped scissors the tetrodes are cut to a length of approximately 500 micrometers (or a bit less: 300 micrometers) longer than the fiber tip, cut with a slight angle to lower the chances of cross-links 
 
 * now the ferrule of the optical fiber is glued to the EIB backside (for better adhesion: it helps to roughen the area to be glued on the EIB with a sharp blade)
 
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/ferrule_glue.png" width="200">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/photos_wiki/ferrule_glue.png" width="200">
 
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/EIB_TetrODrive_fiber.png" width="300">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/photos_wiki/EIB_TetrODrive_fiber.png" width="300">
 
 
 # Gold Plating and optical measurement
@@ -211,4 +211,4 @@ we milled the head plate out of an aluminum alloy plate
 
 * a thin-layer is robust enough for wire and fiber protection
 
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/head_fixed_in_vivo_implant.png" width="600">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/photos_wiki/head_fixed_in_vivo_implant.png" width="600">
