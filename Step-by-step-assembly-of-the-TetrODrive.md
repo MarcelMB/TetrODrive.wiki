@@ -13,7 +13,8 @@ Tetrode twisting is explained in more detail in this [JOVE paper](https://www.jo
 We placed the twister on a folding lifting table pad for easy height adjustments pointing towards a custom-made fixation cross on the top to separate the four wires.
 A hook, that collects the wires, is fixed to the twister clamp. The tetrode ends at the hook will be used for attachment to the EIB.
 
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/tetrode_twister.png" width="200">
+
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/photos_wiki/tetrode_twister.png.png" width="200">
 
 
 
