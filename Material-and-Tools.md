@@ -8,7 +8,7 @@
 |Tetrode fabrication|Epoxy coated forceps |Fine scientific tools|911220-21||
 |Electroplating| NanoZ with ADPT-nanoZ_NN-32 adapter|White matter LLC or Multichannel Systems|---|---|
 |3D resin printer| Photon Anycubic| Anycubic| ----||
-|3D print postcuring|????? | ????| ----||any nail polish lamp works, intead of an expensive 3D print curing UV lamp
+|3D print UV postcuring|NailStar NS-01|TheBodySource on amazon|---|any nail polish lamp works, intead of an expensive 3D print curing UV lamp
 |Motorized drill/grinder/cutter|Professional drill/grinder IBS/E|Proxxon|NO 28 481|used to cut metal cannulas and deburr/smooth them
 |Slot screwdriver|PicoFinish 260 P| Wiha|42388|2 mm slotted
 |Drilling|0.8 mm tungsten carbide burr|Bungard|81008|
