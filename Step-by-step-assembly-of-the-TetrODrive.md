@@ -10,7 +10,7 @@ Tetrode twisting is explained in more detail in this [JOVE paper](https://www.jo
 
 [GitHub: Open Ephys tetrode twister](https://github.com/open-ephys/twister),  [Open Ephys webpage](https://open-ephys.org/twister)
 
-We placed the twister on a laboratory lifting table pad for easy height adjustments pointing towards a custom-made fixation cross on the top to separate the four wires.
+We placed the twister on a laboratory lifting table for easy height adjustments pointing towards a custom-made fixation cross on the top to separate the four wires.
 A hook, that collects the wires, is fixed to the twister clamp. The tetrode ends at the hook will be used for attachment to the EIB.
 
 
