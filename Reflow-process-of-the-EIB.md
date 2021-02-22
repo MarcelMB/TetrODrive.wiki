@@ -8,29 +8,29 @@
 3. solder reflow
 
 * fixate the EIB board with magnets on a magnetic board, it must not move during the procedure
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/Reflow/EIB_fixation.jpg" width="400">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/photos_wiki/Reflow/EIB_fixation.jpg" width="400">
 
 
 * take a clean metal sheet frame mask (it has cutouts at the exact locations/distances of the gold areas on the EIB), cleaning can be done with isopropanol and compressed air
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/Reflow/metalsheetframemask.jpg" width="400">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/photos_wiki/Reflow/metalsheetframemask.jpg" width="400">
 
 
 * align the metal sheet frame mask with the golden areas of the EIBs, fixate the metal sheet with magnets, it should not move
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/Reflow/aligned_gold_mask.png" width="400">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/photos_wiki/Reflow/aligned_gold_mask.png" width="400">
 
 * apply solder paste in the direction of the holes with a silicone spatula
 
 _we use lead-free M8 no clean solder paste from AIM solder_
 
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/Reflow/solder_paste_application.jpg" width="200">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/photos_wiki/Reflow/solder_paste_application.jpg" width="200">
 
 * get rid of excess paste 
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/Reflow/excessive_paste_removal.png" width="400">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/photos_wiki/Reflow/excessive_paste_removal.png" width="400">
 
 * remove the EIB (which has now the solder paste applied) from the magnetic table and align the Hirose connectors under the microscope
 * the two protruding small cylinders of the connector are inserted into the two orange marked holes on the EIB front side
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/Reflow/Hirose_connector.png" width="200">
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/Reflow/EIB_connector_insertion_points.png" width="400">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/photos_wiki/Reflow/Hirose_connector.png" width="200">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/photos_wiki/Reflow/EIB_connector_insertion_points.png" width="400">
 
 
 
@@ -40,9 +40,9 @@ _simply connect the oven to the power outlet via the reflow control unit and pla
 
 _we use Reflow Controller V3 PRO from Beta LAYOUT_
 
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/Reflow/reflow_control_unit.png" width="200">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/photos_wiki/Reflow/reflow_control_unit.png" width="200">
 
-<img src="https://github.com/MarcelMB/TetrODrive/blob/main/Parts%20list/Reflow/EIB_oven.jpg" width="300">
+<img src="https://github.com/MarcelMB/TetrODrive/blob/main/photos_wiki/Reflow/EIB_oven.jpg" width="300">
 
 
 the heating and cooling steps are controlled automatically (just turn on the oven on maximum heat):
