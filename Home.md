@@ -7,3 +7,5 @@
 [Reflow process to solder connector and EIB efficiently](https://github.com/MarcelMB/TetrODrive/wiki/Reflow-process-of-the-EIB)
 
 [PCB/EIB vendors](https://github.com/MarcelMB/TetrODrive/blob/main/EIB_PCB/PCB_EIB_vendors.md)
+
+[3D printing advices](https://github.com/MarcelMB/TetrODrive)
