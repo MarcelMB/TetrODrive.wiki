@@ -39,7 +39,7 @@ _backside of EIB_
 <img src="https://github.com/MarcelMB/TetrODrive/blob/main/EIB_PCB/EIB_front_back.png" width="500">
 
 
-* use the provided [designs files](https://github.com/MarcelMB/TetrODrive/tree/main/PCB) to order the EIB at some of the [proposed vendors](https://github.com/MarcelMB/TetrODrive/blob/main/PCB/PCB_EIB_vendors.md)
+* use the provided [designs files](https://github.com/MarcelMB/TetrODrive/tree/main/EIB_PCB) to order the EIB at some of the [proposed vendors](https://github.com/MarcelMB/TetrODrive/blob/main/EIB_PCB/PCB_EIB_vendors.md)
 * we used a reflow soldering process to connect a male Hirose DF 12 connector to the EIBs
 _you can use any other EIB, that do not need manual fixation of the connector, we would suggest a zero insertion force connector over an omnetics plug to minimize plugging force_
 
