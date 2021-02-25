@@ -61,7 +61,7 @@ The intan headstage has an omnetics connector. Therefore, we use a permanently i
 
 # Optical fibers
 
-* general explanation of how to handle, polish and cleave fibers can be found in the [Thorlabs documentation](https://www.thorlabs.de/drawings/348b7aa0f1ab9ff1-123BBB47-F51F-9002-1ECC37BEE99F44C3/FN96A-Manual.pdf)
+* general explanation of how to handle, polish and cleave fibers can be found in the [Thorlabs documentation](https://www.thorlabs.de/thorproduct.cfm?partnumber=FN96A)
 * to reduce autofluorescence we used a steel ferrule for fiber photometry, for regular optogenetic stimulation we used a ceramic ferrule
 * since the fiber will be going in a loop from the EIB to the microdrive it is important that the fiber is long enough
 * for protection we insert it in a kevlar protective tubing
